@@ -1,0 +1,10 @@
+# ==============================================================================
+# NEXT UK PRICE TRACKER - SEARCH QUERIES & CATEGORY URLS
+# Paste one search keyword OR full Next UK URL per line below.
+# Lines starting with # are ignored.
+# ==============================================================================
+
+nike trainers
+mens velvet blazer
+womens midi dress
+https://www.next.co.uk/shop/mens/clothing/suits

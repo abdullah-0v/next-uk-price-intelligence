@@ -1,0 +1,7 @@
+patchright>=1.49.0
+curl_cffi>=0.7.0
+pydantic>=2.7.0
+pandas>=2.2.0
+openpyxl>=3.1.2
+rich>=13.7.1
+pyinstaller>=6.10.0

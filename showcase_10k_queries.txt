@@ -1,0 +1,38 @@
+# ==============================================================================
+# NEXT UK 10K+ MULTI-DEPARTMENT CATALOG (31 VERIFIED ENDPOINTS & QUERIES)
+# ==============================================================================
+
+# --- VERIFIED DEPARTMENT ENDPOINTS (11) ---
+https://www.next.co.uk/shop/womens/clothing
+https://www.next.co.uk/shop/mens/clothing
+https://www.next.co.uk/shop/womens/accessories
+https://www.next.co.uk/shop/mens/accessories
+https://www.next.co.uk/shop/boys/clothing
+https://www.next.co.uk/shop/girls/clothing
+https://www.next.co.uk/shop/baby/clothing
+https://www.next.co.uk/shop/home
+https://www.next.co.uk/shop/home/furniture
+https://www.next.co.uk/shop/home/kitchen-dining/kitchen
+https://www.next.co.uk/shop/home/home-accessories/decorative-accessories
+
+# --- HIGH-YIELD CATEGORY KEYWORDS (20) ---
+dresses
+jackets
+jeans
+shirts
+watches
+handbags
+knitwear
+trousers
+blazers
+hoodies
+skirts
+boots
+heels
+sandals
+pyjamas
+activewear
+bedding
+curtains
+lighting
+rugs
